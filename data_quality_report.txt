@@ -1,0 +1,26 @@
+MUTUAL FUND ANALYTICS - DATA QUALITY REPORT
+
+Dataset Records: 16,243
+Total Columns: 16
+
+Columns Analyzed:
+
+Scheme_Code
+Scheme_Name
+AMC
+Scheme_Type
+Scheme_Category
+NAV
+Average_AUM_Cr
+Launch_Date
+Closure_Date
+
+Data Quality Findings:
+
+NAV contains 2024 missing values.
+Average_AUM_Cr contains 8049 missing values.
+Closure_Date contains 12388 missing values.
+Launch_Date contains 21 missing values.
+Dataset loaded successfully using Pandas.
+
+Conclusion:Dataset is suitable for exploratory data analysis after handling missing values.

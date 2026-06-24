@@ -1,0 +1,14 @@
+AMFI Validation Report
+
+Total Scheme Codes: 16243
+
+Validation Status:
+Completed Successfully
+
+Observations:
+- All scheme codes were loaded successfully.
+- Dataset contains 16,243 unique scheme codes.
+- No duplicate scheme code issues found during validation.
+- Data is suitable for further analysis and dashboard creation.
+
+Validation Completed.
