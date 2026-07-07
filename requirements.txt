@@ -1,6 +1,14 @@
+<<<<<<< HEAD
 pandas
 numpy
 matplotlib
 seaborn
 plotly
+=======
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+>>>>>>> f0c800fd39e5199755b3d89d88bfd53d375180fa
 requests

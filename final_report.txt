@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Mutual Fund Analytics Project - Final Report
 
 Project Objective:
@@ -28,3 +29,35 @@ Files Created:
 
 Conclusion:
 The dataset was successfully loaded and analyzed. Missing values were identified and documented. Initial analysis provides useful insights into mutual fund NAV and fund characteristics.
+=======
+Mutual Fund Analytics Project - Final Report
+
+Project Objective:
+Analyze mutual fund data to identify fund performance, NAV trends, and investment insights.
+
+Dataset:
+Kaggle Mutual Fund Dataset
+
+Total Records:
+16,243
+
+Analysis Performed:
+
+1. Dataset loading and validation
+2. Missing value analysis
+3. Data quality assessment
+4. NAV distribution analysis
+5. Basic mutual fund performance exploration
+
+Files Created:
+
+* data_ingestion.py
+* analysis.py
+* chart_generation.py
+* data_quality_report.txt
+* README.md
+* requirements.txt
+
+Conclusion:
+The dataset was successfully loaded and analyzed. Missing values were identified and documented. Initial analysis provides useful insights into mutual fund NAV and fund characteristics.
+>>>>>>> f0c800fd39e5199755b3d89d88bfd53d375180fa

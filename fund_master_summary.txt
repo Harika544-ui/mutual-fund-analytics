@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Fund Master Summary
 
 Total Schemes: 16243
@@ -16,4 +17,24 @@ Key Observations:
 - Open Ended schemes are the most common.
 - Dataset provides a wide variety of investment options across different risk profiles.
 
+=======
+Fund Master Summary
+
+Total Schemes: 16243
+
+Unique Fund Houses (AMC): 54
+
+Scheme Types:
+- Open Ended
+- Close Ended
+- Interval Fund
+
+Key Observations:
+- Dataset contains 16,243 mutual fund schemes.
+- 54 Asset Management Companies (AMCs) are present.
+- Most schemes belong to Equity, Debt, Hybrid, and Solution Oriented categories.
+- Open Ended schemes are the most common.
+- Dataset provides a wide variety of investment options across different risk profiles.
+
+>>>>>>> f0c800fd39e5199755b3d89d88bfd53d375180fa
 Analysis Completed Successfully.
